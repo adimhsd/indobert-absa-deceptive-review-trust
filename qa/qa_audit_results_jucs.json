@@ -1,0 +1,82 @@
+{
+  "overall_status": "PASS",
+  "em_dash_audit": {
+    "status": "PASS",
+    "counts": {
+      "full_manuscript_jucs.md": 0,
+      "cover_letter_jucs.md": 0,
+      "references_jucs.bib": 0,
+      "build_jucs_docx.py": 0,
+      "repo_README.md": 0,
+      "manuscript_jucs_ready.docx": 0,
+      "manuscript_jucs_blind.docx": 0,
+      "title_page_jucs.docx": 0,
+      "JUCS_Publishing_Agreement_V6_2026_prefilled.docx": 0,
+      "manuscript_jucs_ready.pdf": 0,
+      "manuscript_jucs_blind.pdf": 0,
+      "title_page_jucs.pdf": 0
+    }
+  },
+  "numerical_parity": {
+    "status": "PASS",
+    "ready_vs_blind_tables_identical": true,
+    "table_count": 13,
+    "cells_and_assertions_checked": 766,
+    "mismatch_count": 0,
+    "mismatches": [],
+    "headline_missing_tokens": {}
+  },
+  "citations_and_content": {
+    "status": "PASS",
+    "ref_count": 36,
+    "alphabetically_sorted": true,
+    "bib_dois": 36,
+    "ref_dois": 36,
+    "leftover_numeric_cites": [],
+    "jiki_mentions_in_body": [],
+    "shap_in_abstract_and_keywords": true,
+    "categories_line": "Categories: H.3.1, H.3.3, I.2.6, I.2.7, I.5.4, J.1",
+    "doi_line": "DOI: 10.3897/jucs.<SubmissionNumber>",
+    "international_generalizability_ok": true,
+    "cope_ai_disclosure_ok": true
+  },
+  "ooxml_and_blind": {
+    "status": "PASS",
+    "xml_errors": [],
+    "template_leaks": [],
+    "blind_leaks": [],
+    "repo_link_placement_ok": true,
+    "pdf_pages": {
+      "ready": 24,
+      "blind": 24,
+      "title_page": 2,
+      "within_jucs_20_25_limit": true
+    },
+    "docx_details": {
+      "manuscript_jucs_ready.docx": {
+        "a4_ok": true,
+        "margins_ok": true,
+        "running_header_empty": true,
+        "omath_count": 8,
+        "embedded_media_count": 7,
+        "all_tables_6917_dxa": true
+      },
+      "manuscript_jucs_blind.docx": {
+        "a4_ok": true,
+        "margins_ok": true,
+        "running_header_empty": true,
+        "omath_count": 8,
+        "embedded_media_count": 7,
+        "all_tables_6917_dxa": true
+      },
+      "title_page_jucs.docx": {
+        "a4_ok": true,
+        "margins_ok": true,
+        "running_header_empty": true,
+        "omath_count": 0,
+        "embedded_media_count": 0,
+        "all_tables_6917_dxa": true
+      }
+    }
+  }
+}
