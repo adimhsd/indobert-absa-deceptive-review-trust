@@ -1,0 +1,37 @@
+{
+  "project": "Tema 4 BKD - IndoBERT ABSA, Deceptive Review Detection & Digital Business Trust",
+  "target_journal": "JIKI Fasilkom UI (SINTA 2 #906, Diamond OA Rp 0) / Backup: JASKS STIS (SINTA 2 #3442, Rp 0)",
+  "random_state": 42,
+  "python_version": "3.12.16",
+  "pytorch_version": "2.6.0+cu124",
+  "gpu_device": "NVIDIA T1000 8GB",
+  "tables_generated": [
+    "baselines_stage_b_metrics.csv",
+    "dataset_audit.json",
+    "silver_absa_audit_sample.csv",
+    "stage_b_all_raw_metrics.csv",
+    "table10_trust_score_shops.csv",
+    "table11_trust_sensitivity_ranking.csv",
+    "table11b_trust_score_categories.csv",
+    "table12_efficiency_benchmark.csv",
+    "table1_corpus_statistics.csv",
+    "table2_prdect_aspect_distribution.csv",
+    "table3_sentiment_emotion_benchmark.csv",
+    "table4_absa_marketplace_and_hoasa.csv",
+    "table5_deceptive_ablation.csv",
+    "table6_attack_type_sensitivity.csv",
+    "table7_shap_feature_importance.csv",
+    "table8_error_analysis_cases.csv",
+    "table9_real_corpus_suspicious_prevalence.csv",
+    "transformers_stage_b_metrics.csv"
+  ],
+  "figures_generated": [
+    "fig1_pipeline_architecture.png",
+    "fig2_corpus_eda_aspects.png",
+    "fig3_absa_sentiment_benchmark.png",
+    "fig4_deceptive_ablation_and_shap.png",
+    "fig5_roc_pr_calibration_cm.png",
+    "fig6_trust_adjusted_rating_shift.png",
+    "fig7_efficiency_accuracy_tradeoff.png"
+  ]
+}

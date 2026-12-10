@@ -1,0 +1,12 @@
+error_type,attack_type,category,rating,p_pos_indobert,delta_discrepancy,exact_dup_count,word_count,pred_prob,raw_text
+False_Positive,Organic,elektronik,5,0.9995871186256409,0.00041288137435913086,1,4.0,0.9986856807652023,Good.. Good.. Good. Good
+False_Positive,Organic,pertukangan,4,0.153997540473938,0.596002459526062,1,13.0,0.9849879889608438,awalnya bagus tp setelah dipakai agak lama jd kurang kencang..padahal merek krisbow.
+False_Positive,Organic,handphone,5,0.9990155696868896,0.0009844303131103516,1,7.0,0.952055525809571,Biarkan bintang yang berbicara. Thx gan
+False_Positive,Organic,olahraga,5,0.4114668071269989,0.5885331630706787,1,11.0,0.9500656245302258,"barang bagus mulus kuat cuma kardus luarnya aja yang gak bagus,"
+False_Positive,Organic,fashion,5,0.9999963045120239,3.6954879760742188e-06,2,8.0,0.8933659812322188,"Bagus sesuai gambar, dibungkus rapi dan pengiriman cepat"
+False_Negative,Type2_TemplateSpam,elektronik,5,0.9999428987503052,5.710124969482422e-05,1,4.0,0.00021286827803825616,"Packingan bagus
+Barang berkualitas 👍"
+False_Negative,Type2_TemplateSpam,olahraga,5,0.9999958276748657,4.172325134277344e-06,1,5.0,0.00022145150137397823,"Pelayanan oke, barang sesuai mantap"
+False_Negative,Type2_TemplateSpam,elektronik,4,0.999993085861206,0.24999308586120605,1,5.0,0.0006869289461459338,Recommended dan pengiriman terima kasih
+False_Negative,Type2_TemplateSpam,olahraga,3,0.9999891519546509,0.4999891519546509,1,4.0,0.0022236536672671577,"Barang sudah diterima, gan"
+False_Negative,Type2_TemplateSpam,olahraga,5,0.9999914169311523,8.58306884765625e-06,1,5.0,0.00230677418862484,"Barang sesuai gambar, pelayanan mantap ! 👍"

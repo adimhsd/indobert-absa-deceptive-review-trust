@@ -1,0 +1,205 @@
+{
+  "random_state": 42,
+  "downloads": {
+    "prdect_id": {
+      "url": "https://huggingface.co/datasets/ZakyF/PRDECT-ID/resolve/main/PRDECT-ID%20Dataset.csv",
+      "local_path": "C:\\Users\\adimhsd\\OpenBot\\Shared\\riset-bkd\\semester-4-fake-review-absa\\data\\raw\\prdect_id_raw.csv",
+      "bytes": 1262177,
+      "sha256": "1dfdde6bb169ad57aab4211ecf45a75a4111b774ab43932f6d39c349bfd92bde",
+      "doi": "10.1016/j.dib.2022.108554 / 10.17632/574v66hf2v.1",
+      "license": "CC BY 4.0",
+      "source": "Mendeley Data / HuggingFace Mirror (Sutoyo et al., 2022, Data in Brief)"
+    },
+    "tokopedia_2019": {
+      "url": "https://huggingface.co/datasets/farhamu/tokopedia-product-reviews-2019/resolve/main/tokopedia-product-reviews-2019.csv",
+      "local_path": "C:\\Users\\adimhsd\\OpenBot\\Shared\\riset-bkd\\semester-4-fake-review-absa\\data\\raw\\tokopedia_2019_raw.csv",
+      "bytes": 9842197,
+      "sha256": "dbffc29078db1894e60884c526fe4d0ccbc592f33fe95d2e5ac2d8f96336b7ed",
+      "doi": "N/A (Open Community Repository: farhamu/tokopedia-product-reviews-2019)",
+      "license": "Open Public Research Dataset (HuggingFace)",
+      "source": "HuggingFace Datasets (farhamu/tokopedia-product-reviews-2019)"
+    },
+    "hoasa_train": {
+      "url": "https://raw.githubusercontent.com/IndoNLP/indonlu/master/dataset/hoasa_absa-airy/train_preprocess.csv",
+      "local_path": "C:\\Users\\adimhsd\\OpenBot\\Shared\\riset-bkd\\semester-4-fake-review-absa\\data\\raw\\hoasa_train.csv",
+      "bytes": 381239,
+      "sha256": "752935b62235f1a719c5e526e4ac68b3ba452f84a2a6f911ef20cb855b23546d",
+      "doi": "10.18653/v1/2020.aacl-main.85",
+      "license": "MIT / Apache-2.0 (IndoNLU Benchmark, Wilie et al., 2020)",
+      "source": "GitHub IndoNLP/indonlu (hoasa_absa-airy)"
+    },
+    "hoasa_valid": {
+      "url": "https://raw.githubusercontent.com/IndoNLP/indonlu/master/dataset/hoasa_absa-airy/valid_preprocess.csv",
+      "local_path": "C:\\Users\\adimhsd\\OpenBot\\Shared\\riset-bkd\\semester-4-fake-review-absa\\data\\raw\\hoasa_valid.csv",
+      "bytes": 48696,
+      "sha256": "7109001762f0bd83526d3de224c0ba5302bfb781eee6c1334aac8039a188f4fa",
+      "doi": "10.18653/v1/2020.aacl-main.85",
+      "license": "MIT / Apache-2.0 (IndoNLU Benchmark, Wilie et al., 2020)",
+      "source": "GitHub IndoNLP/indonlu (hoasa_absa-airy)"
+    },
+    "hoasa_test": {
+      "url": "https://raw.githubusercontent.com/IndoNLP/indonlu/master/dataset/hoasa_absa-airy/test_preprocess.csv",
+      "local_path": "C:\\Users\\adimhsd\\OpenBot\\Shared\\riset-bkd\\semester-4-fake-review-absa\\data\\raw\\hoasa_test.csv",
+      "bytes": 46817,
+      "sha256": "ce2c7c3f30359e08d4637eb65a05b5a685b888165d40b3133c48c99e1102b094",
+      "doi": "10.18653/v1/2020.aacl-main.85",
+      "license": "MIT / Apache-2.0 (IndoNLU Benchmark, Wilie et al., 2020)",
+      "source": "GitHub IndoNLP/indonlu (hoasa_absa-airy)"
+    }
+  },
+  "prdect_id": {
+    "rows": 5400,
+    "columns": 43,
+    "categories": 29,
+    "products": 1308,
+    "missing_values": 0,
+    "exact_dup_rows_involved": 279,
+    "unique_text_groups": 5236,
+    "slang_normalized_reviews": 3577,
+    "total_slang_replacements": 9789,
+    "emotion_mapping": {
+      "Anger": 0,
+      "Fear": 1,
+      "Happy": 2,
+      "Love": 3,
+      "Sadness": 4
+    },
+    "split_counts": {
+      "train": 3858,
+      "test": 771,
+      "val": 771
+    },
+    "zero_group_overlap_verified": true,
+    "aspect_stats": {
+      "Product_Quality": {
+        "not_mentioned": 1327,
+        "negative": 1727,
+        "positive": 2346
+      },
+      "Price_Value": {
+        "not_mentioned": 4739,
+        "negative": 194,
+        "positive": 467
+      },
+      "Delivery_Logistics": {
+        "not_mentioned": 3157,
+        "negative": 1031,
+        "positive": 1212
+      },
+      "Packaging_Service": {
+        "not_mentioned": 3178,
+        "negative": 929,
+        "positive": 1293
+      }
+    },
+    "any_aspect_rate": 0.9088888888888889,
+    "multi_aspect_ge2_rate": 0.5444444444444444,
+    "mixed_polarity_rate": 0.058888888888888886
+  },
+  "tokopedia_2019": {
+    "rows": 40607,
+    "columns": 37,
+    "categories": 5,
+    "category_counts": {
+      "elektronik": 15897,
+      "fashion": 8910,
+      "olahraga": 7838,
+      "handphone": 6136,
+      "pertukangan": 1826
+    },
+    "products": 3664,
+    "shops": 158,
+    "shops_ge_30_reviews": 77,
+    "products_ge_20_reviews": 347,
+    "rating_counts": {
+      "1": 543,
+      "2": 382,
+      "3": 1825,
+      "4": 7546,
+      "5": 30311
+    },
+    "exact_dup_rows_involved": 10157,
+    "slang_normalized_reviews": 22763,
+    "total_slang_replacements": 42613,
+    "median_word_count": 6.0,
+    "mean_word_count": 8.082917213439941
+  },
+  "hoasa": {
+    "rows_total": 2854,
+    "split_counts": {
+      "train": 2283,
+      "test": 286,
+      "val": 285
+    },
+    "aspects": [
+      "ac",
+      "air_panas",
+      "bau",
+      "general",
+      "kebersihan",
+      "linen",
+      "service",
+      "sunrise_meal",
+      "tv",
+      "wifi"
+    ],
+    "raw_label_values_seen": [
+      "neg",
+      "neg_pos",
+      "neut",
+      "pos"
+    ],
+    "aspect_positive_negative_counts": {
+      "ac": {
+        "neut": 2273,
+        "neg": 515,
+        "pos": 66
+      },
+      "air_panas": {
+        "neut": 2397,
+        "neg": 421,
+        "pos": 36
+      },
+      "bau": {
+        "neut": 2402,
+        "neg": 438,
+        "pos": 14
+      },
+      "general": {
+        "neut": 2519,
+        "neg": 37,
+        "pos": 298
+      },
+      "kebersihan": {
+        "neut": 1665,
+        "neg": 928,
+        "pos": 261
+      },
+      "linen": {
+        "neut": 2000,
+        "neg": 769,
+        "pos": 85
+      },
+      "service": {
+        "neut": 2067,
+        "neg": 472,
+        "pos": 315
+      },
+      "sunrise_meal": {
+        "neut": 2633,
+        "neg": 129,
+        "pos": 92
+      },
+      "tv": {
+        "neut": 2586,
+        "neg": 249,
+        "pos": 19
+      },
+      "wifi": {
+        "neut": 2422,
+        "neg": 404,
+        "pos": 28
+      }
+    }
+  }
+}

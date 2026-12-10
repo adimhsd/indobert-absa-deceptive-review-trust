@@ -1,0 +1,7 @@
+Corpus,Category,Reviews,Hybrid_Suspicious_Count,Hybrid_Suspicious_Pct,Mean_p_dec,Delta_GE_055_Pct,Exact_Dup_GE3_Pct,Short_5Star_Flood_Pct,Spearman_pdec_vs_Signals,Cohen_Kappa_vs_IndepFlag
+Tokopedia-2019,elektronik,15897,5780,36.36,0.3563,2.97,20.6,3.79,0.4877,0.5117
+Tokopedia-2019,fashion,8910,2443,27.42,0.2707,3.57,12.93,3.49,0.4877,0.5117
+Tokopedia-2019,handphone,6136,2100,34.22,0.3371,5.02,19.02,3.55,0.4877,0.5117
+Tokopedia-2019,olahraga,7838,2882,36.77,0.3604,3.48,18.9,3.88,0.4877,0.5117
+Tokopedia-2019,pertukangan,1826,680,37.24,0.36,2.68,17.8,4.65,0.4877,0.5117
+Tokopedia-2019,ALL_CATEGORIES,40607,13885,34.19,0.3356,3.5,18.22,3.74,0.4877,0.5117

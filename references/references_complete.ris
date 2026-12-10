@@ -1,0 +1,607 @@
+TY  - JOUR
+AU  - Handoyo, Sofik
+TI  - Purchasing in the digital age: A meta-analytical perspective on trust, risk, security, and e-WOM in e-commerce
+JO  - Heliyon
+PY  - 2024
+VL  - 10
+IS  - 8
+SP  - e29714
+PB  - Elsevier BV
+DO  - 10.1016/j.heliyon.2024.e29714
+UR  - https://doi.org/10.1016/j.heliyon.2024.e29714
+ID  - handoyo2024purchasing
+ER  - 
+
+TY  - JOUR
+AU  - Orzan, Mihai
+AU  - Petrescu, Maria
+AU  - Caescu, Stefan
+AU  - Chenic, Alina
+AU  - Gironda, John T.
+AU  - Brüggemann, Philipp
+TI  - Fake Consumer Reviews in the Context of Trust, Detection, and Governance
+JO  - International Journal of Consumer Studies
+PY  - 2026
+VL  - 50
+IS  - 4
+SP  - e70231
+PB  - Wiley
+DO  - 10.1111/ijcs.70231
+UR  - https://doi.org/10.1111/ijcs.70231
+ID  - orzan2026fake
+ER  - 
+
+TY  - JOUR
+AU  - Sağlam, Munise Hayrun
+AU  - Aygören, Oğuzhan
+TI  - From Fake-Review Detection to Verifiable Reputation Infrastructures: A Computational Mapping of E-Commerce Review Governance Using BERTopic
+JO  - Informatics
+PY  - 2026
+VL  - 13
+IS  - 11
+SP  - 202
+PB  - MDPI AG
+DO  - 10.3390/informatics13110202
+UR  - https://doi.org/10.3390/informatics13110202
+ID  - saglam2026verifiable
+ER  - 
+
+TY  - CONF
+AU  - Pontiki, Maria
+AU  - Galanis, Dimitris
+AU  - Pavlopoulos, John
+AU  - Papageorgiou, Harris
+AU  - Androutsopoulos, Ion
+AU  - Manandhar, Suresh
+TI  - SemEval-2014 Task 4: Aspect Based Sentiment Analysis
+T2  - Proceedings of the 8th International Workshop on Semantic Evaluation (SemEval 2014)
+PY  - 2014
+SP  - 27
+EP  - 35
+PB  - Association for Computational Linguistics
+DO  - 10.3115/v1/s14-2004
+UR  - https://doi.org/10.3115/v1/s14-2004
+ID  - pontiki2014semeval
+ER  - 
+
+TY  - JOUR
+AU  - Zhang, Wenxuan
+AU  - Li, Xin
+AU  - Deng, Yang
+AU  - Bing, Lidong
+AU  - Lam, Wai
+TI  - A Survey on Aspect-Based Sentiment Analysis: Tasks, Methods, and Challenges
+JO  - IEEE Transactions on Knowledge and Data Engineering
+PY  - 2023
+VL  - 35
+IS  - 11
+SP  - 11019
+EP  - 11038
+PB  - Institute of Electrical and Electronics Engineers (IEEE)
+DO  - 10.1109/tkde.2022.3230975
+UR  - https://doi.org/10.1109/tkde.2022.3230975
+ID  - zhang2023survey
+ER  - 
+
+TY  - JOUR
+AU  - Chauhan, Ganpat Singh
+AU  - Nahta, Ravi
+AU  - Meena, Yogesh Kumar
+AU  - Gopalani, Dinesh
+TI  - Aspect based sentiment analysis using deep learning approaches: A survey
+JO  - Computer Science Review
+PY  - 2023
+VL  - 49
+SP  - 100576
+PB  - Elsevier BV
+DO  - 10.1016/j.cosrev.2023.100576
+UR  - https://doi.org/10.1016/j.cosrev.2023.100576
+ID  - chauhan2023aspect
+ER  - 
+
+TY  - JOUR
+AU  - Wankhade, Mayur
+AU  - Kulkarni, Chaitanya
+AU  - Rao, Annavarapu Chandra Sekhara
+TI  - A survey on aspect base sentiment analysis methods and challenges
+JO  - Applied Soft Computing
+PY  - 2024
+VL  - 167
+SP  - 112249
+PB  - Elsevier BV
+DO  - 10.1016/j.asoc.2024.112249
+UR  - https://doi.org/10.1016/j.asoc.2024.112249
+ID  - wankhade2024survey
+ER  - 
+
+TY  - JOUR
+AU  - Šmíd, Jakub
+AU  - Král, Pavel
+TI  - Cross-lingual aspect-based sentiment analysis: A survey on tasks, approaches, and challenges
+JO  - Information Fusion
+PY  - 2025
+VL  - 120
+SP  - 103073
+PB  - Elsevier BV
+DO  - 10.1016/j.inffus.2025.103073
+UR  - https://doi.org/10.1016/j.inffus.2025.103073
+ID  - smid2025crosslingual
+ER  - 
+
+TY  - CONF
+AU  - Devlin, Jacob
+AU  - Chang, Ming-Wei
+AU  - Lee, Kenton
+AU  - Toutanova, Kristina
+TI  - BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding
+T2  - Proceedings of the 2019 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, Volume 1 (Long and Short Papers)
+PY  - 2019
+SP  - 4171
+EP  - 4186
+PB  - Association for Computational Linguistics
+DO  - 10.18653/v1/n19-1423
+UR  - https://doi.org/10.18653/v1/n19-1423
+ID  - devlin2019bert
+ER  - 
+
+TY  - CONF
+AU  - Wilie, Bryan
+AU  - Vincentio, Karissa
+AU  - Winata, Genta Indra
+AU  - Cahyawijaya, Samuel
+AU  - Li, Xiaohong
+AU  - Lim, Zhi Yuan
+AU  - Soleman, Sidik
+AU  - Mahendra, Rahmad
+AU  - Fung, Pascale
+AU  - Bahar, Syafri
+AU  - Purwarianti, Ayu
+TI  - IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding
+T2  - Proceedings of the 1st Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics and the 10th International Joint Conference on Natural Language Processing
+PY  - 2020
+SP  - 843
+EP  - 857
+PB  - Association for Computational Linguistics
+DO  - 10.18653/v1/2020.aacl-main.85
+UR  - https://doi.org/10.18653/v1/2020.aacl-main.85
+ID  - wilie2020indonlu
+ER  - 
+
+TY  - CONF
+AU  - Koto, Fajri
+AU  - Lau, Jey Han
+AU  - Baldwin, Timothy
+TI  - IndoBERTweet: A Pretrained Language Model for Indonesian Twitter with Effective Domain-Specific Vocabulary Initialization
+T2  - Proceedings of the 2021 Conference on Empirical Methods in Natural Language Processing
+PY  - 2021
+SP  - 10660
+EP  - 10668
+PB  - Association for Computational Linguistics
+DO  - 10.18653/v1/2021.emnlp-main.833
+UR  - https://doi.org/10.18653/v1/2021.emnlp-main.833
+ID  - koto2021indobertweet
+ER  - 
+
+TY  - CONF
+AU  - Aji, Alham Fikri
+AU  - Winata, Genta Indra
+AU  - Koto, Fajri
+AU  - Cahyawijaya, Samuel
+AU  - Romadhony, Ade
+AU  - Mahendra, Rahmad
+AU  - Kurniawan, Kemal
+AU  - Moeljadi, David
+AU  - Prasojo, Radityo Eko
+AU  - Baldwin, Timothy
+AU  - Lau, Jey Han
+AU  - Ruder, Sebastian
+TI  - One Country, 700+ Languages: NLP Challenges for Underrepresented Languages and Dialects in Indonesia
+T2  - Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)
+PY  - 2022
+SP  - 7226
+EP  - 7249
+PB  - Association for Computational Linguistics
+DO  - 10.18653/v1/2022.acl-long.500
+UR  - https://doi.org/10.18653/v1/2022.acl-long.500
+ID  - aji2022one
+ER  - 
+
+TY  - CONF
+AU  - Salsabila, Nikmatun Aliyah
+AU  - Winatmoko, Yosef Ardhito
+AU  - Septiandri, Ali Akbar
+AU  - Jamal, Ade
+TI  - Colloquial Indonesian Lexicon
+T2  - 2018 International Conference on Asian Language Processing (IALP)
+PY  - 2018
+SP  - 226
+EP  - 229
+PB  - IEEE
+DO  - 10.1109/ialp.2018.8629151
+UR  - https://doi.org/10.1109/ialp.2018.8629151
+ID  - salsabila2018colloquial
+ER  - 
+
+TY  - JOUR
+AU  - Nissa, Nuzulul Khairu
+AU  - Yulianti, Evi
+TI  - Multi-label text classification of Indonesian customer reviews using bidirectional encoder representations from transformers language model
+JO  - International Journal of Electrical and Computer Engineering (IJECE)
+PY  - 2023
+VL  - 13
+IS  - 5
+SP  - 5641
+EP  - 5652
+PB  - Institute of Advanced Engineering and Science
+DO  - 10.11591/ijece.v13i5.pp5641-5652
+UR  - https://doi.org/10.11591/ijece.v13i5.pp5641-5652
+ID  - nissa2023multilabel
+ER  - 
+
+TY  - JOUR
+AU  - Imron, Syaiful
+AU  - Setiawan, Esther Irawati
+AU  - Santoso, Joan
+AU  - Purnomo, Mauridhi Hery
+TI  - Aspect Based Sentiment Analysis Marketplace Product Reviews Using BERT, LSTM, and CNN
+JO  - Jurnal RESTI (Rekayasa Sistem dan Teknologi Informasi)
+PY  - 2023
+VL  - 7
+IS  - 3
+SP  - 586
+EP  - 591
+PB  - Ikatan Ahli Informatika Indonesia (IAII)
+DO  - 10.29207/resti.v7i3.4751
+UR  - https://doi.org/10.29207/resti.v7i3.4751
+ID  - imron2023aspect
+ER  - 
+
+TY  - JOUR
+AU  - Adilla, Rahmi Elfa
+AU  - Huda, Muhammad
+AU  - Aziz, Muhammad
+AU  - Suadaa, Lya Hulliyyatus
+TI  - Aspect-Based Sentiment Analysis of Transportation Electrification Opinions on YouTube Comment Data
+JO  - Jurnal Aplikasi Statistika & Komputasi Statistik
+PY  - 2024
+VL  - 16
+IS  - 2
+SP  - 140
+EP  - 157
+PB  - Politeknik Statistika STIS
+DO  - 10.34123/jurnalasks.v16i2.790
+UR  - https://doi.org/10.34123/jurnalasks.v16i2.790
+ID  - adilla2024aspect
+ER  - 
+
+TY  - JOUR
+AU  - Perwira, Rifki Indra
+AU  - Permadi, Vynska Amalia
+AU  - Purnamasari, Dian Indri
+AU  - Agusdin, Riza Prapascatama
+TI  - Domain-Specific Fine-Tuning of IndoBERT for Aspect-Based Sentiment Analysis in Indonesian Travel User-Generated Content
+JO  - Journal of Information Systems Engineering and Business Intelligence
+PY  - 2025
+VL  - 11
+IS  - 1
+SP  - 30
+EP  - 40
+PB  - Universitas Airlangga
+DO  - 10.20473/jisebi.11.1.30-40
+UR  - https://doi.org/10.20473/jisebi.11.1.30-40
+ID  - perwira2025domain
+ER  - 
+
+TY  - JOUR
+AU  - Syazali, Muhammad Rizki
+AU  - Yulianti, Evi
+TI  - Classification of Economic Activities in Indonesia Using IndoBERT Language Model
+JO  - Jurnal Ilmu Komputer dan Informasi
+PY  - 2025
+VL  - 18
+IS  - 2
+SP  - 155
+EP  - 165
+PB  - Faculty of Computer Science, Universitas Indonesia
+DO  - 10.21609/jiki.v18i2.1446
+UR  - https://doi.org/10.21609/jiki.v18i2.1446
+ID  - syazali2025classification
+ER  - 
+
+TY  - JOUR
+AU  - Widodo, Sulisetyo Puji
+AU  - Noviyanti, Isnaeni
+TI  - Analyzing Medium and Long Text Indonesian Tourism Feedback Using Topic Modeling and Sentiment Analysis
+JO  - Jurnal Aplikasi Statistika & Komputasi Statistik
+PY  - 2026
+VL  - 18
+IS  - 1
+SP  - 98
+EP  - 114
+PB  - Politeknik Statistika STIS
+DO  - 10.34123/jurnalasks.v18i1.895
+UR  - https://doi.org/10.34123/jurnalasks.v18i1.895
+ID  - widodo2026analyzing
+ER  - 
+
+TY  - JOUR
+AU  - Scott, Timothy Louis
+AU  - Goh, Wei Wei
+AU  - Khan, Navid Ali
+TI  - Aspect-Based Sentiment Analysis on Amazon Product Reviews Using a Novel Hybrid Machine Learning Algorithm
+JO  - JUCS - Journal of Universal Computer Science
+PY  - 2025
+VL  - 31
+IS  - 11
+SP  - 1147
+EP  - 1174
+PB  - Pensoft Publishers
+DO  - 10.3897/jucs.146032
+UR  - https://doi.org/10.3897/jucs.146032
+ID  - scott2025aspect
+ER  - 
+
+TY  - JOUR
+AU  - Mohawesh, Rami
+AU  - Xu, Shuxiang
+AU  - Tran, Son N.
+AU  - Ollington, Robert
+AU  - Springer, Matthew
+AU  - Jararweh, Yaser
+AU  - Maqsood, Sumbal
+TI  - Fake Reviews Detection: A Survey
+JO  - IEEE Access
+PY  - 2021
+VL  - 9
+SP  - 65771
+EP  - 65802
+PB  - Institute of Electrical and Electronics Engineers (IEEE)
+DO  - 10.1109/access.2021.3075573
+UR  - https://doi.org/10.1109/access.2021.3075573
+ID  - mohawesh2021fake
+ER  - 
+
+TY  - JOUR
+AU  - Salminen, Joni
+AU  - Kandpal, Chandrashekhar
+AU  - Kamel, Ahmed Mohamed
+AU  - Jung, Soon-gyo
+AU  - Jansen, Bernard J.
+TI  - Creating and detecting fake reviews of online products
+JO  - Journal of Retailing and Consumer Services
+PY  - 2022
+VL  - 64
+SP  - 102771
+PB  - Elsevier BV
+DO  - 10.1016/j.jretconser.2021.102771
+UR  - https://doi.org/10.1016/j.jretconser.2021.102771
+ID  - salminen2022creating
+ER  - 
+
+TY  - JOUR
+AU  - Zhao, Yuexin
+AU  - Tang, Siyi
+AU  - Zhang, Hongyu
+AU  - Lyu, Long
+TI  - AI vs. human: A large-scale analysis of AI-generated fake reviews, human-generated fake reviews and authentic reviews
+JO  - Journal of Retailing and Consumer Services
+PY  - 2025
+VL  - 87
+SP  - 104400
+PB  - Elsevier BV
+DO  - 10.1016/j.jretconser.2025.104400
+UR  - https://doi.org/10.1016/j.jretconser.2025.104400
+ID  - zhao2025ai
+ER  - 
+
+TY  - JOUR
+AU  - Premathilaka, Rukshika
+TI  - Context-Aware Detection of Deceptive Design Patterns in E-Commerce Websites Using Word Embedding Based Deep Learning Paradigms
+JO  - Jurnal Ilmu Komputer dan Informasi
+PY  - 2025
+VL  - 18
+IS  - 2
+SP  - 239
+EP  - 249
+PB  - Faculty of Computer Science, Universitas Indonesia
+DO  - 10.21609/jiki.v18i2.1530
+UR  - https://doi.org/10.21609/jiki.v18i2.1530
+ID  - premathilaka2025context
+ER  - 
+
+TY  - JOUR
+AU  - Soekarta, Rendra
+AU  - Putra, Fajar Rahardika Bahari
+AU  - Aras, Suhardi
+AU  - Setyawan, Muhammad Rizki
+AU  - Ruimassa, Reinhard
+AU  - Ilham, Ahmad
+TI  - Fake Reviews Detection in Tokopedia Using Fine-Tuned BERT-Indonesia
+JO  - Ingénierie des Systèmes d'Information
+PY  - 2026
+VL  - 31
+IS  - 2
+SP  - 401
+EP  - 409
+PB  - International Information and Engineering Technology Association
+DO  - 10.18280/isi.310208
+UR  - https://doi.org/10.18280/isi.310208
+ID  - soekarta2026fake
+ER  - 
+
+TY  - JOUR
+AU  - Hajek, Petr
+AU  - Hikkerova, Lubica
+AU  - Sahut, Jean-Michel
+TI  - Fake review detection in e-Commerce platforms using aspect-based sentiment analysis
+JO  - Journal of Business Research
+PY  - 2023
+VL  - 167
+SP  - 114143
+PB  - Elsevier BV
+DO  - 10.1016/j.jbusres.2023.114143
+UR  - https://doi.org/10.1016/j.jbusres.2023.114143
+ID  - hajek2023fake
+ER  - 
+
+TY  - JOUR
+AU  - Luo, Jiwei
+AU  - Luo, Jian
+AU  - Nan, Guofang
+AU  - Li, Dahui
+TI  - Fake review detection system for online E-commerce platforms: A supervised general mixed probability approach
+JO  - Decision Support Systems
+PY  - 2023
+VL  - 175
+SP  - 114045
+PB  - Elsevier BV
+DO  - 10.1016/j.dss.2023.114045
+UR  - https://doi.org/10.1016/j.dss.2023.114045
+ID  - luo2023fake
+ER  - 
+
+TY  - CONF
+AU  - Sharifpour, Kiana
+AU  - Lahmiri, Salim
+TI  - Fake Review Detection Using Rating-Sentiment Inconsistency
+T2  - 2023 International Conference on Machine Learning and Applications (ICMLA)
+PY  - 2023
+SP  - 926
+EP  - 931
+PB  - IEEE
+DO  - 10.1109/icmla58977.2023.00137
+UR  - https://doi.org/10.1109/icmla58977.2023.00137
+ID  - sharifpour2023fake
+ER  - 
+
+TY  - JOUR
+AU  - Wang, Yuqiu
+AU  - Ngai, Eric W. T.
+AU  - Li, Kai
+TI  - The effect of review content richness on product review helpfulness: The moderating role of rating inconsistency
+JO  - Electronic Commerce Research and Applications
+PY  - 2023
+VL  - 61
+SP  - 101290
+PB  - Elsevier BV
+DO  - 10.1016/j.elerap.2023.101290
+UR  - https://doi.org/10.1016/j.elerap.2023.101290
+ID  - wang2023effect
+ER  - 
+
+TY  - JOUR
+AU  - Wu, Huiqiong
+AU  - Guo, Guibing
+AU  - Yang, Enneng
+AU  - Luo, Yudong
+AU  - Chu, Yabo
+AU  - Jiang, Linying
+AU  - Wang, Xingwei
+TI  - PESI: Personalized Explanation recommendation with Sentiment Inconsistency between ratings and reviews
+JO  - Knowledge-Based Systems
+PY  - 2024
+VL  - 283
+SP  - 111133
+PB  - Elsevier BV
+DO  - 10.1016/j.knosys.2023.111133
+UR  - https://doi.org/10.1016/j.knosys.2023.111133
+ID  - wu2024pesi
+ER  - 
+
+TY  - JOUR
+AU  - Ennaouri, Mohammed
+AU  - Zellou, Ahmed
+TI  - Enhancing Fake Review Detection Using Linguistic Exaggeration, BERT Embeddings, and Fuzzy Logic
+JO  - IEEE Access
+PY  - 2025
+VL  - 13
+SP  - 135957
+EP  - 135968
+PB  - Institute of Electrical and Electronics Engineers (IEEE)
+DO  - 10.1109/access.2025.3594629
+UR  - https://doi.org/10.1109/access.2025.3594629
+ID  - ennaouri2025enhancing
+ER  - 
+
+TY  - JOUR
+AU  - Mughal, Nimra
+AU  - Mujtaba, Ghulam
+AU  - Mughal, Muhammad Hussain
+AU  - Manaf, Abdul
+AU  - Kamangar, Zainab
+TI  - Fake Reviews Detection on E-Commerce Websites Using Novel User Behavioral Features: An Experimental Study
+JO  - ACM Transactions on Asian and Low-Resource Language Information Processing
+PY  - 2025
+VL  - 24
+IS  - 9
+SP  - 1
+EP  - 44
+PB  - Association for Computing Machinery (ACM)
+DO  - 10.1145/3748493
+UR  - https://doi.org/10.1145/3748493
+ID  - mughal2025fake
+ER  - 
+
+TY  - JOUR
+AU  - Cai, Yuqing
+AU  - Saga, Ryosuke
+TI  - Sentiment-Segmented Tri-Training for Fake Review Detection
+JO  - IEEE Access
+PY  - 2026
+VL  - 14
+SP  - 52219
+EP  - 52229
+PB  - Institute of Electrical and Electronics Engineers (IEEE)
+DO  - 10.1109/access.2026.3680243
+UR  - https://doi.org/10.1109/access.2026.3680243
+ID  - cai2026sentiment
+ER  - 
+
+TY  - JOUR
+AU  - Qin, Jindong
+AU  - Zeng, Mingzhi
+AU  - Wei, Xiao
+AU  - Pedrycz, Witold
+TI  - Ranking products through online reviews: A novel data-driven method based on interval type-2 fuzzy sets and sentiment analysis
+JO  - Journal of the Operational Research Society
+PY  - 2024
+VL  - 75
+IS  - 5
+SP  - 860
+EP  - 873
+PB  - Informa UK Limited
+DO  - 10.1080/01605682.2023.2215823
+UR  - https://doi.org/10.1080/01605682.2023.2215823
+ID  - qin2024ranking
+ER  - 
+
+TY  - JOUR
+AU  - Mazurek, Jiri
+AU  - Perez-Rico, Cristina
+AU  - Fernandez-Garcia, Carlos
+TI  - A proposal of a relative weighted online 5-star rating system as a way to mitigate online reviews biases
+JO  - E+M Ekonomie a Management
+PY  - 2025
+VL  - 28
+IS  - 2
+SP  - 180
+EP  - 191
+PB  - Technical University of Liberec
+DO  - 10.15240/tul/001/2025-5-008
+UR  - https://doi.org/10.15240/tul/001/2025-5-008
+ID  - mazurek2025proposal
+ER  - 
+
+TY  - JOUR
+AU  - Jakhar, Abhishek
+AU  - Indian, Ajay
+TI  - Explainable fake review detection: A hybrid deep learning model for E-commerce platforms to enhance customer trust
+JO  - Journal of Retailing and Consumer Services
+PY  - 2026
+VL  - 92
+SP  - 104796
+PB  - Elsevier BV
+DO  - 10.1016/j.jretconser.2026.104796
+UR  - https://doi.org/10.1016/j.jretconser.2026.104796
+ID  - jakhar2026explainable
+ER  - 
