@@ -368,11 +368,17 @@ def audit_numerical_parity(ready_paras: List[str], ready_tables: List[List[List[
         ("full_manuscript_jucs.md", md_txt),
         ("manuscript_jucs_ready.docx", ready_full),
         ("cover_letter_jucs.md", cl_txt),
-        ("README.md", rm_txt),
     ]:
         miss = [tok for tok in headline if tok not in txt]
         if miss:
             missing[dname] = miss
+    rm_miss = []
+    for tok in headline:
+        tok_id = tok.replace(",", "_T_").replace(".", ",").replace("_T_", ".")
+        if tok not in rm_txt and tok_id not in rm_txt:
+            rm_miss.append(tok)
+    if rm_miss:
+        missing["README.md"] = rm_miss
     tp_tokens = ["48,861", "40,607", "0.9818", "0.9955", "0.9204", "0.7937", "0.9147", "0.9850", "34.19%", "-0.2404"]
     tp_miss = [tok for tok in tp_tokens if tok not in tp_full]
     if tp_miss:
