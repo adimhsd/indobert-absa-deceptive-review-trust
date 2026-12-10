@@ -1,4 +1,4 @@
-# Experiment Results Report: Tema 4 BKD (JIKI Fasilkom UI / JASKS STIS)
+# Experiment Results Report: Tema 4 BKD (J.UCS, Scopus Q3)
 
 - **Lingkungan Eksekusi Terverifikasi:** Python `3.12.16` (`.venv`), PyTorch `2.6.0+cu124`, GPU `NVIDIA T1000 8GB` (8192 MiB VRAM, FP32 *eager attention* dengan *frozen lower-10 layer representation caching* untuk fine-tuning 2 blok Transformer teratas), CPU `Intel Core i7-7700 @ 3.60GHz`, `RANDOM_STATE = 42`.
 - **Sumber Angka:** Seluruh angka eksak di bawah diambil langsung dari berkas CSV/JSON keluaran pipeline terverifikasi (`src/01`–`src/06`) di `outputs/tables/` dan 7 figur resolusi 300 DPI di `outputs/figures/`.
@@ -107,7 +107,7 @@ Benchmark multi-tipe $N = 6.000$ dibangun dari ulasan Tokopedia-2019 nyata yang 
 
 ---
 
-## 5. Benchmark Efisiensi Perangkat Keras UMKM (`Table 12`)
+## 5. Benchmark Efisiensi Perangkat Keras MSME (`Table 12`)
 
 Diukur langsung di perangkat lokal (`NVIDIA T1000 8GB` FP32 *eager* vs `Intel Core i7-7700` CPU) pada `max_len = 96`:
 
@@ -121,7 +121,7 @@ Diukur langsung di perangkat lokal (`NVIDIA T1000 8GB` FP32 *eager* vs `Intel Co
 | `IndoBERT-base-p1` | 125,63 | 239,69 | 574,3 | 13,76 / 15,66 | 146,8 | 44,39 / 52,18 | 22,0 |
 | `Hybrid_LGBM_Head_Only` | 0,05 | 1,27 | 0,0 |: |: | **3,05 / 3,34** | **37.908,9** |
 
-- **Implikasi Praktis bagi UMKM & Marketplace:** `IndoBERT-base-p1` hanya membutuhkan **574,3 MB VRAM** dan memproses **146,8 ulasan/detik** pada GPU kelas pemula (`T1000`), bahkan `IndoBERT-lite-base-p1` hanya membutuhkan **139,3 MB VRAM** (**24,57 MB disk**) dengan latensi CPU **43,1 ms/ulasan** tanpa GPU, sementara kepala klasifikasi hibrida (`Hybrid_LGBM_Head_Only`) hanya menambah overhead **3,05 ms/ulasan** di CPU.
+- **Implikasi Praktis bagi MSME & Marketplace:** `IndoBERT-base-p1` hanya membutuhkan **574,3 MB VRAM** dan memproses **146,8 ulasan/detik** pada GPU kelas pemula (`T1000`), bahkan `IndoBERT-lite-base-p1` hanya membutuhkan **139,3 MB VRAM** (**24,57 MB disk**) dengan latensi CPU **43,1 ms/ulasan** tanpa GPU, sementara kepala klasifikasi hibrida (`Hybrid_LGBM_Head_Only`) hanya menambah overhead **3,05 ms/ulasan** di CPU.
 
 ---
 

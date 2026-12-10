@@ -1,9 +1,8 @@
-# Experiment Design: Theme 4 (JIKI Fasilkom UI, SINTA 2)
+# Experiment Design: Theme 4 (J.UCS, Scopus Q3)
 
 **Working Title:** *IndoBERT-Based Aspect Sentiment Analysis and Deceptive Review Detection for Digital Business Trust in Indonesian E-Commerce Marketplaces*  
-**Target Venue:** *Jurnal Ilmu Komputer dan Informasi (JIKI)*, Faculty of Computer Science, Universitas Indonesia (SINTA 2, Diamond Open Access Rp 0)  
-**Secondary Target:** *Jurnal Aplikasi Statistika & Komputasi Statistik (JASKS)*, Politeknik Statistika STIS (SINTA 2, Rp 0)  
-**Authors:** Adi Muhamad Muhsidi (Corresponding Author), Qona'ah El Hasan, Arief Surya Lesmana, Muhamad Rifaldi (*Department of Digital Business, Faculty of Economics and Business, Universitas Kuningan, Indonesia*)
+**Target Venue:** *Journal of Universal Computer Science (J.UCS)*, Graz University of Technology consortium (Scopus Q3, Diamond Open Access, no APC)  
+**Authors:** Adi Muhamad Muhsidi (Corresponding Author, Universitas Kuningan, Indonesia), Fahmi Yusuf (Universitas Kuningan, Indonesia), Satria Abadi (Universiti Pendidikan Sultan Idris, Malaysia)
 
 ---
 
@@ -86,7 +85,7 @@ Each review $i$ receives a continuous trust weight parameterized by penalty expo
 $$w_i(\gamma) = \big(1 - p_{\text{dec}}(i)\big)^{\gamma} \cdot \left(1 + 0.25 \cdot \frac{\sum_{k=1}^{4} (1 - p_{\text{none},i,k})}{4}\right)$$
 We compute `Raw_Rating` vs `Trust_Adjusted_Rating` and per-aspect positive shares across all **77 active shops ($\ge 30$ reviews)**, **347 active products ($\ge 20$ reviews)**, and all categories, quantifying ranking reordering via Spearman $\rho$, Kendall $\tau$, mean/max rank shift, and Top-10/Top-20 overlap.
 
-### 5.2 Statistical Testing & UMKM Deployment Benchmark
+### 5.2 Statistical Testing & MSME Deployment Benchmark
 - **Metrics:** Accuracy, Macro-Precision, Macro-Recall, Macro-F1, Weighted-F1, ROC-AUC, PR-AUC, MCC, Brier Score, and 10-bin ECE.
 - **Inference & Hypothesis Tests:** 1,000-resample Bootstrap 95% CI, paired McNemar tests on exact test instances, and paired Wilcoxon signed-rank tests across 5-fold CV.
 - **Hardware Profiling:** Exact parameter counts, disk footprint (MB), peak CUDA VRAM (MB), single-review online latency (`batch=1` mean & p95 ms/review), and `batch=32` throughput (reviews/s) measured on **NVIDIA T1000 8GB** vs **Intel Core i7-7700 CPU**.
