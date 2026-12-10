@@ -34,7 +34,7 @@ Komunikasi elektronik dari mulut ke mulut (*electronic word-of-mouth* / e-WOM) d
 | Ablasi Deteksi Ulasan Palsu (`N_test = 1.200`) | `A6_Proposed_Hybrid_XGB` | `0,9147` Macro-F1 (`0,9848` ROC-AUC, `0,0154` ECE) | `outputs/tables/table5_deceptive_ablation.csv` |
 | Ablasi Deteksi Ulasan Palsu (CV 5-Lipatan) | `A5_Proposed_Hybrid_LGBM` | `0,9095` uji F1 (`0,9850` ROC-AUC, `0,8816 ± 0,0233` CV) | `outputs/tables/table5_deceptive_ablation.csv` |
 | Audit Tokopedia-2019 Mentah (`N = 40.607`) | `A5_Proposed_Hybrid_LGBM` | `34,19%` ditandai (`13.885`), Spearman `0,4877`, Kappa `0,5117` | `outputs/tables/table9_real_corpus_suspicious_prevalence.csv` |
-| Koreksi Trust Toko & Produk (`gamma = 2,0`) | Bobot Trust Kontinu | Toko maks `-0,2404` bintang (geser `-17` peringkat); Produk rerata `27,29` geser peringkat | `outputs/tables/table10_trust_score_shops.csv`, `table11_trust_sensitivity_ranking.csv` |
+| Koreksi Trust Toko & Produk (`gamma = 2,0`) | Bobot Trust Kontinu | Toko maks `-0,2404` bintang (geser `-17` peringkat); Produk rerata `27,29` geser peringkat | `outputs/tables/table10_trust_score_shops.csv`, `outputs/tables/table11_trust_sensitivity_ranking.csv` |
 | Latensi Perangkat Keras (`max_len = 96`, `batch = 1`) | `IndoBERT-base-p1` / `IndoBERT-lite` | `13,76 ms` GPU T1000 / `43,12-44,39 ms` CPU i7-7700 | `outputs/tables/table12_efficiency_benchmark.csv` |
 
 ---

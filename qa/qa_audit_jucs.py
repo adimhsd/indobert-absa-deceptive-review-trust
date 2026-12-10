@@ -3,8 +3,8 @@
 Verifies:
 1. Zero em-dash (U+2014) across ALL deliverables (.md, .bib, .py, .docx internal XMLs, PDF text, README).
 2. 100% numerical parity across CSV/JSON/Parquet/NPZ truth sources and all 13 tables in ready/blind DOCX.
-3. J.UCS author-year citation 1-to-1 parity across body text, alphabetical References, and references_jucs.bib (36/36 DOIs),
-   plus zero leftover numeric [1]..[36] citations and zero JIKI template mentions.
+6. J.UCS author-year citation 1-to-1 parity across body text, alphabetical References, and references_jucs.bib (38/38 DOIs),
+   plus zero leftover numeric [1]..[38] citations and zero JIKI template mentions.
 4. Abstract/Keywords sync (SHAP Explainability present in Abstract), ACM 1998 Categories, DOI placeholder,
    international low-resource generalizability framing, and COPE AI disclosure.
 5. J.UCS Word V5 / Style Guide V4 OOXML validity (A4, 12.2cm printing width, 0 running headers, centered page footer,
@@ -15,7 +15,9 @@ Verifies:
 from __future__ import annotations
 
 import json
+import os
 import re
+import shutil
 import subprocess
 import sys
 import xml.etree.ElementTree as ET
@@ -37,8 +39,8 @@ DATA_PROC_DIR = ROOT_DIR / "data" / "processed"
 MODELS_DIR = ROOT_DIR / "outputs" / "models"
 JUCS_DIR = ROOT_DIR / "manuscript-jucs"
 QA_DIR = ROOT_DIR / "qa"
-REPO_DIR = ROOT_DIR.parent / "indobert-absa-deceptive-review-trust"
-PDFTOTEXT = r"C:\Users\adimhsd\AppData\Local\Programs\MiKTeX\miktex\bin\x64\pdftotext.exe"
+REPO_DIR = ROOT_DIR if not JUCS_DIR.exists() else ROOT_DIR.parent / "indobert-absa-deceptive-review-trust"
+PDFTOTEXT = os.environ.get("PDFTOTEXT") or shutil.which("pdftotext") or str(Path.home() / "AppData" / "Local" / "Programs" / "MiKTeX" / "miktex" / "bin" / "x64" / "pdftotext.exe")
 
 sys.path.insert(0, str(SRC_DIR))
 import config  # noqa: E402
@@ -569,7 +571,91 @@ def audit_ooxml_and_blind(ready_pdf_pages: int, blind_pdf_pages: int, blind_pdf_
     }
 
 
+def run_standalone_repo_audit() -> None:
+    """Run portable standalone verification when executed inside the public GitHub repository."""
+    ref_dir = REPO_DIR / "references"
+    check_files = [
+        REPO_DIR / "README.md",
+        REPO_DIR / "experiment_design.md",
+        REPO_DIR / "experiment_results.md",
+        ref_dir / "references_jucs.bib",
+        ref_dir / "references_complete.bib",
+        ref_dir / "references_complete.ris",
+        QA_DIR / "qa_audit_jucs.py",
+    ]
+    em_counts = {p.name: p.read_text(encoding="utf-8").count("\u2014") for p in check_files}
+    em_ok = all(v == 0 for v in em_counts.values())
+
+    jucs_dois = [d.lower() for d in re.findall(r"doi\s*=\s*\{([^}]+)\}", (ref_dir / "references_jucs.bib").read_text(encoding="utf-8"), flags=re.I)]
+    comp_bib_dois = [d.lower() for d in re.findall(r"doi\s*=\s*\{([^}]+)\}", (ref_dir / "references_complete.bib").read_text(encoding="utf-8"), flags=re.I)]
+    comp_ris_dois = [d.lower() for d in re.findall(r"^DO\s+-\s+(\S+)", (ref_dir / "references_complete.ris").read_text(encoding="utf-8"), flags=re.M)]
+    refs_ok = len(set(jucs_dois)) == 38 and jucs_dois == comp_bib_dois == comp_ris_dois
+
+    audit_json = json.loads((TABLES_DIR / "dataset_audit.json").read_text(encoding="utf-8"))
+    total_reviews = audit_json["prdect_id"]["rows"] + audit_json["tokopedia_2019"]["rows"] + audit_json["hoasa"]["rows_total"]
+
+    df_tok = pd.read_parquet(DATA_PROC_DIR / "tokopedia_2019_scored.parquet")
+    cat_rhos, cat_kaps = [], []
+    for _, g in df_tok.groupby("category"):
+        rr, _ = stats.spearmanr(g["p_dec_hybrid"], g["indep_anomaly_signals"])
+        kk = cohen_kappa_score(g["is_suspicious_hybrid"], g["indep_suspicious_flag"])
+        cat_rhos.append(round(float(rr), 4))
+        cat_kaps.append(round(float(kk), 4))
+    rho_range = f"{min(cat_rhos):.4f}-{max(cat_rhos):.4f}"
+    kappa_range = f"{min(cat_kaps):.4f}-{max(cat_kaps):.4f}"
+
+    npz = np.load(MODELS_DIR / "preds_deceptive_ablation.npz")
+    a6_cm = confusion_matrix(npz["y_true"], npz["A6_Proposed_Hybrid_XGB__preds"]).tolist()
+    a5_cm = confusion_matrix(npz["y_true"], npz["A5_Proposed_Hybrid_LGBM__preds"]).tolist()
+
+    rm_txt = (REPO_DIR / "README.md").read_text(encoding="utf-8")
+    headline = ["48,861", "40,607", "5,400", "2,854", "0.9818", "0.9955", "0.6813", "0.9204", "0.7937", "0.9147", "0.9095", "0.9850", "34.19%", "-0.2404", "43.12", "44.39"]
+    rm_miss = []
+    for tok in headline:
+        tok_id = tok.replace(",", "_T_").replace(".", ",").replace("_T_", ".")
+        if tok not in rm_txt and tok_id not in rm_txt:
+            rm_miss.append(tok)
+
+    parity_ok = (
+        total_reviews == 48861
+        and rho_range == "0.4187-0.5206"
+        and kappa_range == "0.4646-0.5534"
+        and a6_cm == [[930, 30], [35, 205]]
+        and a5_cm == [[938, 22], [45, 195]]
+        and len(rm_miss) == 0
+    )
+
+    overall = em_ok and refs_ok and parity_ok
+    report = {
+        "mode": "standalone_repo",
+        "overall_status": "PASS" if overall else "FAIL",
+        "em_dash_audit": {"status": "PASS" if em_ok else "FAIL", "counts": em_counts},
+        "references_parity": {
+            "status": "PASS" if refs_ok else "FAIL",
+            "jucs_bib_dois": len(jucs_dois),
+            "complete_bib_dois": len(comp_bib_dois),
+            "complete_ris_dois": len(comp_ris_dois),
+        },
+        "numerical_parity": {
+            "status": "PASS" if parity_ok else "FAIL",
+            "total_reviews": total_reviews,
+            "rho_range": rho_range,
+            "kappa_range": kappa_range,
+            "a6_cm": a6_cm,
+            "a5_cm": a5_cm,
+            "readme_missing_tokens": rm_miss,
+        },
+    }
+    print(json.dumps(report, indent=2, ensure_ascii=False))
+    if not overall:
+        sys.exit(1)
+
+
 def main() -> None:
+    if not JUCS_DIR.exists():
+        run_standalone_repo_audit()
+        return
+
     ready_paras, ready_tables = extract_docx_structure(JUCS_DIR / "manuscript_jucs_ready.docx")
     _, blind_tables = extract_docx_structure(JUCS_DIR / "manuscript_jucs_blind.docx")
     tp_paras, _ = extract_docx_structure(JUCS_DIR / "title_page_jucs.docx")
