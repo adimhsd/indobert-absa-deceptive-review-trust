@@ -49,6 +49,29 @@ R_NS = "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}"
 
 EXPECTED_REPO_URL = "https://github.com/adimhsd/indobert-absa-deceptive-review-trust"
 
+MODEL_DISP_MAP: Dict[str, str] = {
+    "TF-IDF LR": "TFIDF_LogReg",
+    "TF-IDF SVC": "TFIDF_LinearSVC",
+    "TF-IDF RF": "TFIDF_RandomForest",
+    "TF-IDF LGBM": "TFIDF_LightGBM",
+    "TF-IDF XGB": "TFIDF_XGBoost",
+    "BiLSTM-Attn": "BiLSTM_Attn",
+    "IndoBERT-lite": "IndoBERT-lite-base-p1",
+    "IndoLEM-BERT": "IndoLEM-IndoBERT",
+    "IndoBERT-base": "IndoBERT-base-p1",
+    "Hybrid LGBM Head": "Hybrid_LGBM_Head_Only",
+}
+
+CFG_DISP_MAP: Dict[str, str] = {
+    "A1: Lexical TF-IDF": "A1_Lexical_TFIDF_LGBM",
+    "A2: Behavioral/Dup": "A2_Behavioral_Metadata_LGBM",
+    "A3: IndoBERT Emb": "A3_IndoBERT_AspectEmb_LGBM",
+    "A4: Cross-Modal Δ": "A4_CrossModal_Discrepancy_LGBM",
+    "A5: Hybrid (LGBM)": "A5_Proposed_Hybrid_LGBM",
+    "A6: Hybrid (XGB)": "A6_Proposed_Hybrid_XGB",
+    "A7: Hybrid (MLP)": "A7_Proposed_Hybrid_MLP",
+}
+
 
 def q_round(val: float, digits: int = 4) -> str:
     fmt = "0." + ("0" * digits) if digits > 0 else "0"
@@ -102,6 +125,8 @@ def check_em_dashes(ready_pdf_txt: str, blind_pdf_txt: str, tp_pdf_txt: str) -> 
         ("references_jucs.bib", JUCS_DIR / "references_jucs.bib"),
         ("build_jucs_docx.py", QA_DIR / "build_jucs_docx.py"),
         ("repo_README.md", REPO_DIR / "README.md"),
+        ("repo_experiment_design.md", REPO_DIR / "experiment_design.md"),
+        ("repo_experiment_results.md", REPO_DIR / "experiment_results.md"),
     ]
     for lbl, p in text_files:
         counts[lbl] = p.read_text(encoding="utf-8").count("\u2014")
@@ -169,7 +194,7 @@ def audit_numerical_parity(ready_paras: List[str], ready_tables: List[List[List[
     for i in range(len(s3)):
         row = ready_tables[2][i + 1]
         sr, er = s3.iloc[i], e3.iloc[i]
-        chk(f"T3.r{i}.model", row[0], sr["model"])
+        chk(f"T3.r{i}.model", MODEL_DISP_MAP.get(row[0], row[0]), sr["model"])
         chk(f"T3.r{i}.s_acc", row[1], q_round(sr["accuracy"], 4))
         chk(f"T3.r{i}.s_f1", row[2], f"{q_round(sr['macro_f1'], 4)} ({q_round(sr['macro_f1_ci95_lo'], 4)}-{q_round(sr['macro_f1_ci95_hi'], 4)})")
         chk(f"T3.r{i}.s_auc", row[3], q_round(sr["roc_auc"], 4))
@@ -185,7 +210,7 @@ def audit_numerical_parity(ready_paras: List[str], ready_tables: List[List[List[
     t4 = pd.read_csv(TABLES_DIR / "table4_absa_marketplace_and_hoasa.csv")
     for i, r in t4.iterrows():
         row = ready_tables[3][i + 1]
-        chk(f"T4.r{i}.model", row[0], r["model"])
+        chk(f"T4.r{i}.model", MODEL_DISP_MAP.get(row[0], row[0]), r["model"])
         chk(f"T4.r{i}.q", row[1], q_round(r["Product_Quality_F1"], 4))
         chk(f"T4.r{i}.p", row[2], q_round(r["Price_Value_F1"], 4))
         chk(f"T4.r{i}.d", row[3], q_round(r["Delivery_Logistics_F1"], 4))
@@ -199,7 +224,7 @@ def audit_numerical_parity(ready_paras: List[str], ready_tables: List[List[List[
     t5 = pd.read_csv(TABLES_DIR / "table5_deceptive_ablation.csv")
     for i, r in t5.iterrows():
         row = ready_tables[4][i + 1]
-        chk(f"T5.r{i}.cfg", row[0], r["config"])
+        chk(f"T5.r{i}.cfg", CFG_DISP_MAP.get(row[0], row[0]), r["config"])
         chk(f"T5.r{i}.acc", row[1], q_round(r["accuracy"], 4))
         chk(f"T5.r{i}.f1", row[2], f"{q_round(r['macro_f1'], 4)} ({q_round(r['macro_f1_ci95_lo'], 4)}-{q_round(r['macro_f1_ci95_hi'], 4)})")
         chk(f"T5.r{i}.auc", row[3], f"{q_round(r['roc_auc'], 4)} ({q_round(r['roc_auc_ci95_lo'], 4)}-{q_round(r['roc_auc_ci95_hi'], 4)})")
@@ -208,13 +233,13 @@ def audit_numerical_parity(ready_paras: List[str], ready_tables: List[List[List[
         chk(f"T5.r{i}.brier", row[6], q_round(r["brier_score"], 4))
         chk(f"T5.r{i}.ece", row[7], q_round(r["ece"], 4))
         chk(f"T5.r{i}.p", row[8], fmt_p(r["mcnemar_p"]))
-        chk(f"T5.r{i}.cv", row[9], f"{q_round(r['cv5_macro_f1_mean'], 4)} +/- {q_round(r['cv5_macro_f1_std'], 4)}")
+        chk(f"T5.r{i}.cv", row[9].replace("+/-", "±"), f"{q_round(r['cv5_macro_f1_mean'], 4)} ± {q_round(r['cv5_macro_f1_std'], 4)}")
 
     # Table 6
     t6 = pd.read_csv(TABLES_DIR / "table6_attack_type_sensitivity.csv")
     for i, cfg in enumerate(t5["config"].tolist()):
         row = ready_tables[5][i + 1]
-        chk(f"T6.r{i}.cfg", row[0], cfg)
+        chk(f"T6.r{i}.cfg", CFG_DISP_MAP.get(row[0], row[0]), cfg)
         for j, atk in enumerate(["Type1_RatingFlip", "Type2_TemplateSpam", "Type3_GenericFlooding"]):
             sr = t6[(t6["config"] == cfg) & (t6["attack_type"] == atk)].iloc[0]
             chk(f"T6.r{i}.{atk}", row[j + 1], f"{q_round(sr['attack_recall'], 4)} / {q_round(sr['attack_f1'], 4)} / {q_round(sr['attack_roc_auc'], 4)}")
@@ -306,7 +331,7 @@ def audit_numerical_parity(ready_paras: List[str], ready_tables: List[List[List[
     t12 = pd.read_csv(TABLES_DIR / "table12_efficiency_benchmark.csv")
     for i, r in t12.iterrows():
         row = ready_tables[12][i + 1]
-        chk(f"T13.r{i}.m", row[0], r["model"])
+        chk(f"T13.r{i}.m", MODEL_DISP_MAP.get(row[0], row[0]), r["model"])
         chk(f"T13.r{i}.p", row[1], q_round(r["params_M"], 2))
         chk(f"T13.r{i}.d", row[2], q_round(r["disk_mb"], 2))
         chk(f"T13.r{i}.v", row[3], q_round(r["gpu_peak_vram_mb"], 1))
@@ -396,15 +421,16 @@ def audit_citations_and_content(ready_paras: List[str]) -> Dict[str, Any]:
     doi_line = next((p for p in ready_paras if p.startswith("DOI:")), "")
 
     shap_in_abs = "SHAP" in abs_line and "SHAP Explainability" in kw_line
-    intl_ok = ("low- and medium-resource" in ready_full.lower() or "low-resource" in ready_full.lower()) and "language-agnostic" in ready_full.lower()
+    intl_ok = ("low- and medium-resource" in ready_full.lower() or "low-resource" in ready_full.lower()) and "architecturally transferable" in ready_full.lower()
     cope_ok = "COPE" in ready_full and "AI disclosure" in ready_full
+    no_mojibake = not any(ch in md_txt for ch in ("Ã", "Ä", "Å", "\ufeff", "\xa0", "\xad"))
 
     passed = (
-        len(ref_tags_md) == 36
+        len(ref_tags_md) == 38
         and sorted_ok
         and set(ref_tags_md) == body_cites_md
         and body_cites_docx == set(ref_tags_docx) == set(ref_tags_md)
-        and len(bib_dois) == 36
+        and len(bib_dois) == 38
         and bib_dois == ref_dois
         and len(leftover_num) == 0
         and len(jiki_body_hits) == 0
@@ -413,6 +439,7 @@ def audit_citations_and_content(ready_paras: List[str]) -> Dict[str, Any]:
         and "10.3897/jucs.<SubmissionNumber>" in doi_line
         and intl_ok
         and cope_ok
+        and no_mojibake
     )
     return {
         "status": "PASS" if passed else "FAIL",
@@ -427,6 +454,7 @@ def audit_citations_and_content(ready_paras: List[str]) -> Dict[str, Any]:
         "doi_line": doi_line,
         "international_generalizability_ok": intl_ok,
         "cope_ai_disclosure_ok": cope_ok,
+        "no_mojibake": no_mojibake,
     }
 
 

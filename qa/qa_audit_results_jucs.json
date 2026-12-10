@@ -8,6 +8,8 @@
       "references_jucs.bib": 0,
       "build_jucs_docx.py": 0,
       "repo_README.md": 0,
+      "repo_experiment_design.md": 0,
+      "repo_experiment_results.md": 0,
       "manuscript_jucs_ready.docx": 0,
       "manuscript_jucs_blind.docx": 0,
       "title_page_jucs.docx": 0,
@@ -28,17 +30,18 @@
   },
   "citations_and_content": {
     "status": "PASS",
-    "ref_count": 36,
+    "ref_count": 38,
     "alphabetically_sorted": true,
-    "bib_dois": 36,
-    "ref_dois": 36,
+    "bib_dois": 38,
+    "ref_dois": 38,
     "leftover_numeric_cites": [],
     "jiki_mentions_in_body": [],
     "shap_in_abstract_and_keywords": true,
     "categories_line": "Categories: H.3.1, H.3.3, I.2.6, I.2.7, I.5.4, J.1",
     "doi_line": "DOI: 10.3897/jucs.<SubmissionNumber>",
     "international_generalizability_ok": true,
-    "cope_ai_disclosure_ok": true
+    "cope_ai_disclosure_ok": true,
+    "no_mojibake": true
   },
   "ooxml_and_blind": {
     "status": "PASS",

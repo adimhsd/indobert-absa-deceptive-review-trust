@@ -1,6 +1,6 @@
 # Experiment Design: Theme 4 (J.UCS, Scopus Q3)
 
-**Working Title:** *IndoBERT-Based Aspect Sentiment Analysis and Deceptive Review Detection for Digital Business Trust in Indonesian E-Commerce Marketplaces*  
+**Working Title:** *Cross-Modal Aspect Sentiment Analysis and Deceptive Review Detection for Trust-Adjusted Rating in Colloquial E-Commerce Marketplaces*  
 **Target Venue:** *Journal of Universal Computer Science (J.UCS)*, Graz University of Technology consortium (Scopus Q3, Diamond Open Access, no APC)  
 **Authors:** Adi Muhamad Muhsidi (Corresponding Author, Universitas Kuningan, Indonesia), Fahmi Yusuf (Universitas Kuningan, Indonesia), Satria Abadi (Universiti Pendidikan Sultan Idris, Malaysia)
 

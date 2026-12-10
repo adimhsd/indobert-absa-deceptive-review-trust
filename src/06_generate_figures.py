@@ -1,4 +1,4 @@
-"""Stage F: Generate 7 publication-grade 300 DPI figures (100% English, JIKI 2-column & grayscale-safe)."""
+"""Stage F: Generate 7 publication-grade 300 DPI figures (100% English, J.UCS & grayscale-safe)."""
 
 from __future__ import annotations
 
@@ -134,7 +134,7 @@ def fig1_pipeline_architecture() -> None:
     draw_box(
         85.0, 15.8, 20.5, 18.0,
         "4. Digital Business Trust Score",
-        "• Trust Weight w_i(γ=2):\n  (1 − p_dec)^γ · (1 + 0.25·M_i/4)\n• Raw vs Trust-Adjusted:\n  Shop Ratings (77 active)\n  4-Aspect Positive Shares\n• Rank Shift & Top-K Audit\n• GPU/CPU UMKM Latency",
+        "• Trust Weight w_i(γ=2):\n  (1 − p_dec)^γ · (1 + 0.25·M_i/4)\n• Raw vs Trust-Adjusted:\n  Shop Ratings (77 active)\n  4-Aspect Positive Shares\n• Rank Shift & Top-K Audit\n• GPU/CPU MSME Latency",
         fc="#F7F8FA", ec=COLORS["dark"], title_fc=COLORS["dark"]
     )
 
@@ -153,7 +153,7 @@ def fig1_pipeline_architecture() -> None:
 
 
 def fig2_corpus_eda_aspects() -> None:
-    """Figure 2: 3-Panel EDA — Rating x Emotion, Aspect Mention Comparison, Word Length & Shop Duplication."""
+    """Figure 2: 3-Panel EDA: Rating x Emotion, Aspect Mention Comparison, Word Length & Shop Duplication."""
     df_p = pd.read_parquet(DATA_PROC_DIR / "prdect_id_processed.parquet")
     df_t = pd.read_parquet(DATA_PROC_DIR / "tokopedia_2019_scored.parquet")
 
@@ -417,8 +417,8 @@ def fig5_roc_pr_calibration_cm() -> None:
     ax.plot([0, 1], [0, 1], "k--", alpha=0.5, label="Perfectly Calibrated")
     ax.set_xlabel("Mean Predicted Probability")
     ax.set_ylabel("Fraction of Deceptive Reviews")
-    ax.set_title("(c) Probability Calibration Curves")
-    ax.legend(frameon=True, facecolor="white", framealpha=0.90, edgecolor="#CCCCCC", loc="upper left", fontsize=7.6)
+    ax.set_title("(c) Calibration Reliability (8 Uniform Bins)")
+    ax.legend(frameon=True, facecolor="white", framealpha=0.92, edgecolor="none", loc="lower right", fontsize=6.0, handlelength=1.5, borderaxespad=0.2)
     ax.grid(alpha=0.3, linestyle=":")
 
     # (d) Confusion Matrix of best Hybrid model
@@ -586,7 +586,7 @@ def fig7_efficiency_accuracy_tradeoff() -> None:
     ax.set_yticklabels([f"{m}\n({p:.1f}M params)" for m, p in zip(eff_b["model"], eff_b["params_M"])], fontsize=8)
     ax.invert_yaxis()
     ax.set_xlabel("Batch-32 Throughput (reviews/sec, log scale)")
-    ax.set_title("(b) UMKM Batch Processing Throughput")
+    ax.set_title("(b) MSME Batch Processing Throughput")
     ax.legend(frameon=False, loc="lower right")
     ax.grid(axis="x", linestyle=":", alpha=0.5)
 
