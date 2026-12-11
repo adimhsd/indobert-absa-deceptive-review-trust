@@ -39,6 +39,42 @@ Komunikasi elektronik dari mulut ke mulut (*electronic word-of-mouth* / e-WOM) d
 
 ---
 
+## Visualisasi Hasil Analisis & Pemodelan
+
+### 1. Arsitektur Pipeline IndoBERT-ABSA & Deteksi Ulasan Palsu Lintas-Modal
+
+![Arsitektur Pipeline IndoBERT-ABSA dan Deteksi Ulasan Palsu Lintas-Modal](outputs/figures/fig1_pipeline_architecture.png)
+
+Pipeline empat tahap bebas kebocoran data pada `48.861` ulasan memadukan normalisasi slang bahasa Indonesia (`195` entri), model Multi-Head `IndoBERT-base-p1` ABSA, ekstraksi diskrepansi lintas-modal dan sinyal perilaku, serta kalibrasi *Trust-Adjusted Rating* untuk toko dan kategori marketplace.
+
+### 2. Tolok Ukur Sembilan Model pada Sentimen, Emosi, ABSA, & HoASA
+
+![Tolok Ukur Sembilan Model pada Sentimen, Emosi, ABSA 4-Aspek, dan HoASA 10-Aspek](outputs/figures/fig3_absa_sentiment_benchmark.png)
+
+`IndoBERT-base-p1` memimpin sentimen emas (`0,9818` Macro-F1) dan `IndoBERT-lite-base-p1` unggul pada emosi 5-kelas (`0,6813` Macro-F1), sedangkan model gradien leksikal `TFIDF_LightGBM` (`0,9204` PRDECT-ID 4-aspek) dan `TFIDF_XGBoost` (`0,7937` HoASA 10-aspek) tetap tangguh pada sinyal kata kunci maupun uji penyembunyian OOV.
+
+### 3. Studi Ablasi Deteksi Ulasan Palsu, F1 per Arketipe, & SHAP Top-12
+
+![Studi Ablasi Deteksi Ulasan Palsu, F1 per Arketipe, dan Atribusi SHAP Top-12](outputs/figures/fig4_deceptive_ablation_and_shap.png)
+
+Ablasi tujuh jalur membuktikan bahwa integrasi lintas-modal (`A6_Proposed_Hybrid_XGB` `0,9147` Macro-F1 dan `A5_Proposed_Hybrid_LGBM` `0,9095` Macro-F1 / `0,9850` ROC-AUC) melampaui fitur tunggal di seluruh tiga arketipe manipulasi, dengan fitur diskrepansi (`delta_discrepancy`) dan kemiripan teks (`max_tfidf_sim`) mendominasi atribusi `TreeExplainer` SHAP.
+
+### 4. Kurva ROC, Precision-Recall, Kalibrasi, & Confusion Matrix
+
+![Kurva ROC, Precision-Recall, Kalibrasi, dan Confusion Matrix Detektor Ulasan Palsu](outputs/figures/fig5_roc_pr_calibration_cm.png)
+
+Kurva diskriminasi, reliabilitas kalibrasi (`ECE = 0,0154`), dan matriks konfusi pada `N = 1.200` ulasan uji menunjukkan `A6_Proposed_Hybrid_XGB` mencapai tingkat kesalahan positif rendah (`30` FP / `3,1%`) dan *recall* deteksi ulasan manipulatif tinggi (`205` TP / `85,4%`).
+
+### 5. Pergeseran Rating Toko & Koreksi Inflasi Rating Kategori Tokopedia
+
+![Pergeseran Rating Toko dan Koreksi Inflasi Rating Kategori Tokopedia](outputs/figures/fig6_trust_adjusted_rating_shift.png)
+
+Penerapan bobot kepercayaan kontinu (`gamma = 2,0`) pada `40.607` ulasan Tokopedia-2019 mendeteksi `34,19%` ulasan mencurigakan dan mengoreksi inflasi rating hingga `-0,2404` bintang (`-17` peringkat) pada `77` toko aktif, dengan koreksi rata-rata kategori terbesar di segmen Handphone (`-0,14` bintang).
+
+**Figur pendukung lainnya di [`outputs/figures/`](outputs/figures/):** [Eksplorasi Korpus & Distribusi Aspek (`fig2_corpus_eda_aspects.png`)](outputs/figures/fig2_corpus_eda_aspects.png) dan [Trade-off Akurasi vs Latensi GPU/CPU UMKM (`fig7_efficiency_accuracy_tradeoff.png`)](outputs/figures/fig7_efficiency_accuracy_tradeoff.png).
+
+---
+
 ## Struktur Repositori
 
 ```text
@@ -55,7 +91,6 @@ references/            Daftar pustaka BibTeX (.bib) dan RIS (.ris) lengkap yang 
 experiment_design.md   Rincian protokol anti-kebocoran dan formulasi matematis lintas-modal
 experiment_results.md  Uraian lengkap seluruh hasil empiris terverifikasi
 requirements.txt       Daftar dependensi Python 3.12.16 terkunci
-push_to_github.ps1     Skrip bantu untuk menyinkronkan pembaruan repositori ke GitHub
 ```
 
 > **Catatan Terkait Berkas Biner Berukuran Besar:** Enam *checkpoint* PyTorch Transformer hasil *fine-tuning* (`absa_Indo*.pt`, `sent_Indo*.pt`, berukuran antara `24,55 MB` hingga `239,69 MB`) serta matriks penyematan penuh `40.607` baris (`tokopedia_2019_cls_emb.npy`, `59,48 MB`) dikecualikan melalui `.gitignore` agar mematuhi batas ukuran berkas GitHub. Menjalankan `python src/03_train_indobert_models.py` (atau `python src/run_all.py`) akan membangun ulang seluruh *checkpoint* dan penyematan tersebut secara deterministik (`RANDOM_STATE = 42`) dari model publik HuggingFace (`indobenchmark/indobert-base-p1`, `indobenchmark/indobert-lite-base-p1`, `indolem/indobert-base-uncased`).
@@ -64,16 +99,33 @@ push_to_github.ps1     Skrip bantu untuk menyinkronkan pembaruan repositori ke G
 
 ## Cara Menjalankan dan Mereproduksi Pipeline
 
-Teruji pada Python `3.12.16`, PyTorch `2.6.0+cu124` (GPU `NVIDIA T1000 8GB`) dan CPU `Intel Core i7-7700` dengan `RANDOM_STATE = 42`:
+Teruji pada Python `3.12.16`, PyTorch `2.6.0+cu124` (GPU `NVIDIA T1000 8GB`) dan CPU `Intel Core i7-7700` dengan `RANDOM_STATE = 42`. Buat dan aktifkan lingkungan virtual Python (`.venv`) sesuai terminal yang digunakan:
 
-```powershell
-python -m venv .venv
-.venv\Scripts\Activate.ps1
-pip install -r requirements.txt
-python src/run_all.py
+1. **Buat lingkungan virtual:**
+   ```bash
+   python -m venv .venv
+   ```
+   - **Git Bash (Windows):** `source .venv/Scripts/activate`
+   - **Windows CMD:** `.venv\Scripts\activate.bat`
+   - **Windows PowerShell:** `.venv\Scripts\Activate.ps1`
+   - **Linux / macOS:** `source .venv/bin/activate`
+
+2. **Pasang dependensi dan jalankan pipeline lengkap:**
+   ```bash
+   pip install -r requirements.txt
+   python src/run_all.py
+   ```
+
+### Sinkronisasi Manual ke GitHub (Git Bash / CMD)
+
+Untuk menyinkronkan pembaruan repositori ke GitHub secara manual melalui Git Bash atau terminal CMD:
+
+```bash
+git status
+git add -A
+git commit -m "Perbarui artefak eksperimen dan dokumentasi"
+git push origin main
 ```
-
-Pada sistem Linux/macOS dengan *bash*, aktifkan lingkungan virtual melalui `source .venv/bin/activate` sebelum memasang dependensi dan menjalankan `python src/run_all.py`.
 
 ---
 
