@@ -1,4 +1,4 @@
-# Analisis Sentimen Aspek Lintas-Modal dan Deteksi Ulasan Palsu untuk Pemeringkatan Terkalibrasi Kepercayaan di Marketplace E-Commerce Berbahasa Kolokial
+# Cross-Modal Aspect Sentiment Analysis and Deceptive Review Detection for Trust-Adjusted Rating in Colloquial E-Commerce Marketplaces
 
 Repositori reproduktibilitas resmi yang memuat alur eksperimen, korpus tolok ukur, tabel evaluasi, ringkasan atribusi SHAP `TreeExplainer`, figur publikasi, dan referensi terverifikasi untuk artikel ilmiah yang diajukan ke **Journal of Universal Computer Science (J.UCS)**:
 
