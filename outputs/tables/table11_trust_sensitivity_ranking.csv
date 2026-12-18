@@ -1,0 +1,9 @@
+entity_level,setting,n_entities,spearman_rho,kendall_tau,mean_abs_delta_rating,max_drop_delta_rating,mean_abs_rank_shift,max_rank_drop,max_rank_gain,top10_overlap_pct,top20_overlap_pct
+Shop_ge30,Soft_gamma_1.0,77,0.9844,0.9032,0.046,-0.1961,2.81,-15,9,100.0,95.0
+Shop_ge30,Soft_gamma_2.0,77,0.9811,0.895,0.0549,-0.2404,3.09,-17,10,100.0,95.0
+Shop_ge30,Soft_gamma_3.0,77,0.979,0.8868,0.0594,-0.2612,3.22,-17,10,100.0,95.0
+Shop_ge30,HardFilter_p_lt_0.5,77,0.9814,0.893,0.0491,-0.2069,3.06,-15,11,100.0,95.0
+Product_ge20,Soft_gamma_1.0,347,0.9342,0.7932,0.0783,-1.0701,24.78,-143,139,60.0,75.0
+Product_ge20,Soft_gamma_2.0,347,0.9203,0.7712,0.0904,-1.1719,27.29,-164,142,60.0,75.0
+Product_ge20,Soft_gamma_3.0,347,0.9151,0.7626,0.0958,-1.1984,28.12,-175,143,60.0,70.0
+Product_ge20,HardFilter_p_lt_0.5,347,0.9228,0.7748,0.0856,-1.0998,26.83,-152,142,60.0,75.0

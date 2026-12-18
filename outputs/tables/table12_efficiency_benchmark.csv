@@ -1,0 +1,8 @@
+model,params_M,disk_mb,train_sec_4aspect,absa_macro_f1,gpu_b1_mean_ms,gpu_b1_p95_ms,gpu_b32_rev_per_sec,gpu_peak_vram_mb,cpu_b1_mean_ms,cpu_b1_p95_ms,cpu_b32_rev_per_sec
+TFIDF_LogReg,0.04,1.59,,0.8952,,,,0.0,1.969,3.67,11638.2
+TFIDF_LightGBM,0.3,3.74,,0.9204,,,,0.0,4.94,5.436,4043.9
+BiLSTM_Attn,1.18,4.58,,0.8656,2.402,2.631,4216.2,100.9,3.701,4.55,1088.6
+IndoBERT-lite-base-p1,12.87,24.57,94.84,0.8562,15.138,19.446,149.8,139.3,43.12,46.821,28.1
+IndoLEM-IndoBERT,111.75,213.21,100.88,0.772,13.627,14.031,146.5,522.6,43.313,46.927,28.4
+IndoBERT-base-p1,125.63,239.69,99.52,0.8498,13.762,15.658,146.8,574.3,44.385,52.182,22.0
+Hybrid_LGBM_Head_Only,0.05,1.27,0.0,,,,,0.0,3.051,3.344,37908.9

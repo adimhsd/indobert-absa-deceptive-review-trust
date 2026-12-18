@@ -1,0 +1,4 @@
+Corpus,Platform_Domain,Total_Reviews,Categories_or_Aspects,Entities,Dup_Rows_Involved_Pct,Median_Words,Mean_Words,Slang_Normalized_Pct,Primary_Use
+PRDECT-ID (Primary Gold E-Commerce),Tokopedia (29 Categories),5400,29 categories / 4 aspects,1308 products,5.17,12.0,16.17,66.24,Gold Sentiment/Emotion + 4-Aspect ABSA + OOV Generalization
+Tokopedia-2019 (Large Uncurated Marketplace),Tokopedia (5 Categories),40607,5 categories,"3664 products, 158 shops",25.01,6.0,8.08,56.06,"Stage C Deceptive Ablation + 40,607 Real Discovery + Stage D Trust Score"
+IndoNLU HoASA (External Gold ABSA),AiryRooms Hotel Reviews,2854,10 gold human aspects,Official Train/Val/Test,1.23,15.0,18.83,N/A,External Gold Human-Annotated 10-Aspect ABSA Validation

@@ -1,0 +1,26 @@
+feature,modality,mean_abs_shap
+delta_discrepancy,Cross-Modal Discrepancy,2.33615
+max_tfidf_sim,Behavioral & Duplication,1.73539
+word_count,Behavioral & Duplication,0.91741
+expected_aspect_count,IndoBERT Aspect & Semantic,0.69695
+rating_vs_aspect_gap,Cross-Modal Discrepancy,0.3657
+cls_svd_10,IndoBERT Aspect & Semantic,0.31129
+cls_svd_5,IndoBERT Aspect & Semantic,0.2794
+signed_discrepancy,Cross-Modal Discrepancy,0.17346
+cls_svd_2,IndoBERT Aspect & Semantic,0.16111
+rating_minus_prod_mean,Behavioral & Duplication,0.13155
+cls_svd_25,IndoBERT Aspect & Semantic,0.11183
+cls_svd_11,IndoBERT Aspect & Semantic,0.11015
+shop_dup_rate_loo,Behavioral & Duplication,0.10421
+cls_svd_27,IndoBERT Aspect & Semantic,0.10322
+char_len,Behavioral & Duplication,0.09825
+cls_svd_23,IndoBERT Aspect & Semantic,0.09195
+cls_svd_7,IndoBERT Aspect & Semantic,0.09103
+cls_svd_8,IndoBERT Aspect & Semantic,0.0904
+cls_svd_19,IndoBERT Aspect & Semantic,0.09035
+aspect_pol_Price_Value,IndoBERT Aspect & Semantic,0.08396
+cls_svd_28,IndoBERT Aspect & Semantic,0.08077
+cls_svd_30,IndoBERT Aspect & Semantic,0.07766
+p_neg_Price_Value,IndoBERT Aspect & Semantic,0.07376
+cls_svd_12,IndoBERT Aspect & Semantic,0.06823
+cls_svd_17,IndoBERT Aspect & Semantic,0.06789
